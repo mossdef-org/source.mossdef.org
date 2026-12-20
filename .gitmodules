@@ -29,12 +29,6 @@
 [submodule "stangri"]
 	path = stangri
 	url = https://github.com/stangri/stangri.git
-[submodule "remote-agent"]
-	path = remote-agent
-	url = https://github.com/stangri/remote-agent
-[submodule "remote-controller"]
-	path = remote-controller
-	url = https://github.com/stangri/remote-controller
 [submodule "luci-app-yaaw"]
 	path = luci-app-yaaw
 	url = git@github.com:mossdef-org/luci-app-yaaw.git
@@ -48,9 +42,6 @@
 [submodule "mwan4"]
 	path = mwan4
 	url = git@github.com:mossdef-org/mwan4.git
-[submodule "static-device-names"]
-	path = static-device-names
-	url = https://github.com/mossdef-org/static-device-names
 [submodule "chrome-adblock-fast"]
 	path = chrome-adblock-fast
 	url = git@github.com:mossdef-org/chrome-adblock-fast.git
